@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Shammah Busungu
 
-<!--
-**ShammahPaul/ShammahPaul** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+- I'm currently learning Civil Engineering at the Technical University of Kenya.
+- I'm interested in Artificial Intelligence.
+- I'm looking to collaborate on beginner-friendly open source projects
 
-Here are some ideas to get you started:
+## Skills I'm Building
+- Git and GitHub
+- Python, Machine Learning and Prompt Engineering 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current Projects
+- AI Agent
+Perceives its environment (through data, sensors, input)
+Processes/decides using intelligence (rules, models, learning)
+Acts to achieve a goal
+Learns from experience (in advanced systems)
+
+## How to Reach Me
+- Email: shammahbusungu8@gmail.com
+- Contact 0791286650
