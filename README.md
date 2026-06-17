@@ -1,21 +1,44 @@
-# Hi, I'm Shammah Busungu
+# Hello I'm Engineer Shammah Busungu
 
 ## About Me
-- I'm currently learning Civil Engineering at the Technical University of Kenya.
-- I'm interested in Artificial Intelligence.
-- I'm looking to collaborate on beginner-friendly open source projects
+  ### A Certified AI Engineer & Digital Architect
+  - AI Engineer · Prompt Engineer · Web Developer · Digital Marketer.
+  - Crafting intelligent systems that bridge human intent with machine precision.
+    
+    - I specialize in Chatbot Prompt Engineering and developing intelligent AI-driven solutions. I design, optimize, and improve AI systems that enhance automation, communication, and user interaction using LLM APIs like OpenAI and Claude.
+    - Combined with full-stack web development and data-driven marketing, I build scalable digital products that drive real business growth. Every system I build is engineered to think, adapt, and perform.
+    
 
-## Skills I'm Building
-- Git and GitHub
-- Python, Machine Learning and Prompt Engineering 
+## Technical Expertise
+ ### Artificial Intelligence
+ - Prompt Engineering
+ - LLM APIs (OpenAI/Claude)
+ - AI Chatbot Development
+ - AI Workflow Design
+ - Machine Learning Concepts
 
-## Current Projects
-- AI Agent
-Perceives its environment (through data, sensors, input)
-Processes/decides using intelligence (rules, models, learning)
-Acts to achieve a goal
-Learns from experience (in advanced systems)
+ ### Web Development
+ - JavaScript (ES6+)
+ - React.js
+ - Node.js
+ - Python
+ - Responsive Design
+
+ ### Digital Marketing
+ - PPC / Google Ads
+ - SEO Strategy
+ - Content Marketing
+ - Social Media Marketing
+ - Email Automation
+
+## What I Offer
+ - AI Chatbot Development
+ - Web Development
+ - Digital Marketing
+ - Prompt Engineering
+ - Amoung Many Others
 
 ## How to Reach Me
 - Email: shammahbusungu8@gmail.com
-- Contact 0791286650
+- Contact & WhatsApp 0791286650
+- Portfolio https://shammahportfolio.vercel.app/
